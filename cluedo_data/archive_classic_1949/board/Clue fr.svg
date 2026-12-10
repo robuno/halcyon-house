@@ -1,0 +1,1155 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="990"
+   height="765"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.47 r22583"
+   sodipodi:docname="Clue fr.svg">
+  <defs
+     id="defs4">
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       id="perspective10" />
+    <inkscape:perspective
+       id="perspective2828"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective2866"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective2899"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective2958"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3016"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3861"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3883"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3883-5"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3883-6"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3927"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3927-9"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3927-7"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3927-5"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3976"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3976-1"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3976-3"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective4030"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective4085"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective4147"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective4147-6"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective4147-0"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective4210"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective4243"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective4368"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective4368-6"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective4899"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective4899-5"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective5590"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective5590-2"
+       inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
+       inkscape:vp_z="1 : 0.5 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 0.5 : 1"
+       sodipodi:type="inkscape:persp3d" />
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.7"
+     inkscape:cx="393.98846"
+     inkscape:cy="354.09467"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="1280"
+     inkscape:window-height="904"
+     inkscape:window-x="-4"
+     inkscape:window-y="-4"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Calque 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,-287.36218)">
+    <g
+       id="g5490"
+       transform="translate(-3.6034851,-0.22344755)">
+      <rect
+         ry="1.3028356"
+         y="350.2894"
+         x="367.93967"
+         height="647.00269"
+         width="259.95132"
+         id="rect4008-0"
+         style="fill:#000000;fill-opacity:0.27777782;stroke:none" />
+      <path
+         sodipodi:nodetypes="cccccsc"
+         id="path2816-3"
+         d="m 377.54994,363.92877 0,623.3368 236.66069,0.84121 0,-593.89444 -86.20629,0 c 0,0 -1.61886,-30.64016 -31.71742,-30.28357 -102.96597,1.2199 -118.73698,0 -118.73698,0 z"
+         style="fill:none;stroke:#000000;stroke-width:1.15796888px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="ccsc"
+         id="path2818-9"
+         d="m 613.81361,565.62568 c -78.89332,-0.81334 -85.4,-0.81334 -85.4,-0.81334 0,0 0.49089,-27.70335 -25.21333,-27.65333 -118.64133,0.23089 -125.42177,-0.81332 -125.42177,-0.81332"
+         style="fill:none;stroke:#000000;stroke-width:1.13866663px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="ccsc"
+         id="path2818-1-1"
+         d="m 614.22607,738.37767 c -78.89333,-0.81333 -85.4,-0.81333 -85.4,-0.81333 0,0 0.49089,-27.70335 -25.21333,-27.65333 -118.64134,0.23089 -126.14221,-0.81333 -126.14221,-0.81333"
+         style="fill:none;stroke:#000000;stroke-width:1.13866663px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <flowRoot
+         transform="matrix(1.1386667,0,0,1.1386667,303.52696,281.52261)"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+         id="flowRoot2842-8"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2844-1"><rect
+             y="80.219322"
+             x="74.285713"
+             height="45"
+             width="119.28571"
+             id="rect2846-9" /></flowRegion><flowPara
+           id="flowPara2848-5">suspects</flowPara></flowRoot>      <flowRoot
+         transform="matrix(1.0708154,0,0,1.1386667,300.99136,267.10549)"
+         style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+         id="flowRoot2850-3"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2852-2"><rect
+             style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+             y="85.933609"
+             x="78.571426"
+             height="68.571426"
+             width="165"
+             id="rect2854-5" /></flowRegion><flowPara
+           style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+           id="flowPara2856-2">suspects</flowPara></flowRoot>      <flowRoot
+         transform="matrix(1.2408364,0,0,1.4062968,293.60945,254.28734)"
+         style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:150%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Arial;-inkscape-font-specification:Arial"
+         id="flowRoot2924-5"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2926-8"><rect
+             style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:150%;writing-mode:lr-tb;text-anchor:start;font-family:Arial;-inkscape-font-specification:Arial"
+             y="107.36218"
+             x="74.285713"
+             height="110.71429"
+             width="100.71429"
+             id="rect2928-6" /></flowRegion><flowPara
+           id="flowPara4843-7">Col. Moutarde</flowPara><flowPara
+           id="flowPara4845-7">Prof. Plum</flowPara><flowPara
+           id="flowPara4847-2">Mr Green</flowPara><flowPara
+           id="flowPara4849-2">Mme Peacock</flowPara><flowPara
+           id="flowPara4851-9">Miss Scarlett</flowPara><flowPara
+           id="flowPara4853-4">Mme White</flowPara></flowRoot>      <flowRoot
+         transform="matrix(1.2408364,0,0,1.4062968,295.60791,422.77103)"
+         style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:150%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Arial;-inkscape-font-specification:Arial"
+         id="flowRoot2924-4-1"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2926-5-9"><rect
+             style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:150%;writing-mode:lr-tb;text-anchor:start;font-family:Arial;-inkscape-font-specification:Arial"
+             y="107.36218"
+             x="74.285713"
+             height="110.71429"
+             width="100.71429"
+             id="rect2928-5-6" /></flowRegion><flowPara
+           id="flowPara4859-9">Couteau</flowPara><flowPara
+           id="flowPara4861-8">Chandelier</flowPara><flowPara
+           id="flowPara4863-2">Revolver</flowPara><flowPara
+           id="flowPara4865-5">Corde</flowPara><flowPara
+           id="flowPara4867-5">Tuyau de plomb</flowPara><flowPara
+           id="flowPara4869-4">Clé anglaise</flowPara></flowRoot>      <flowRoot
+         transform="matrix(1.2408364,0,0,1.4062968,297.964,594.7097)"
+         style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:150%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Arial;-inkscape-font-specification:Arial"
+         id="flowRoot2924-4-7-9"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2926-5-6-1"><rect
+             style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:150%;writing-mode:lr-tb;text-anchor:start;font-family:Arial;-inkscape-font-specification:Arial"
+             y="107.36218"
+             x="74.285713"
+             height="146.57205"
+             width="83.016548"
+             id="rect2928-5-1-2" /></flowRegion><flowPara
+           id="flowPara4873-5">Hall</flowPara><flowPara
+           id="flowPara4875-0">Salon</flowPara><flowPara
+           id="flowPara4877-8">Salle à manger</flowPara><flowPara
+           id="flowPara4879-3">Cuisine</flowPara><flowPara
+           id="flowPara4881-9">Salle de bal</flowPara><flowPara
+           id="flowPara4883-3">Serre</flowPara><flowPara
+           id="flowPara4885-9">Salle de billard</flowPara><flowPara
+           id="flowPara4887-6">Bibliothèque</flowPara><flowPara
+           id="flowPara4889-7">Bureau</flowPara></flowRoot>      <g
+         transform="matrix(1.1386667,0,0,1.1386667,303.52696,281.52261)"
+         id="g4010-9">
+        <rect
+           style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.08315599;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+           id="rect3077-9"
+           width="109.13078"
+           height="114.51638"
+           x="159.32729"
+           y="106.52361"
+           ry="0.3849771" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00220525px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 180.8173,106.60907 0,113.89028"
+           id="path3915-7" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03374767px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88062,125.79975 109.02784,0"
+           id="path3917-6" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,202.31881 108.95706,0"
+           id="path3917-8-9" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,183.18902 108.95706,0"
+           id="path3917-2-3" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,164.05923 108.95706,0"
+           id="path3917-9-5" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,144.92949 108.95706,0"
+           id="path3917-4-76" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00330603px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 203.12485,106.61017 0,114.14061"
+           id="path3915-3-6" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00220525px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 225.43237,106.60907 0,113.89028"
+           id="path3915-2-5" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00220525px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 247.23483,106.60907 0,113.89028"
+           id="path3915-34-8" />
+      </g>
+      <g
+         id="g4010-1-2"
+         transform="matrix(1.1386667,0,0,1.1386667,303.52696,452.23907)">
+        <rect
+           style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.08315599;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+           id="rect3077-1-5"
+           width="109.13078"
+           height="114.51638"
+           x="159.32729"
+           y="106.52361"
+           ry="0.3849771" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00220525px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 180.8173,106.60907 0,113.89028"
+           id="path3915-38-4" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03374767px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88062,125.79975 109.02784,0"
+           id="path3917-7-4" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,202.31881 108.95706,0"
+           id="path3917-8-4-1" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,183.18902 108.95706,0"
+           id="path3917-2-2-6" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,164.05923 108.95706,0"
+           id="path3917-9-7-1" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,144.92949 108.95706,0"
+           id="path3917-4-7-63" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00330603px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 203.12485,106.61017 0,114.14061"
+           id="path3915-3-9-3" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00220525px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 225.43237,106.60907 0,113.89028"
+           id="path3915-2-3-5" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00220525px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 247.23483,106.60907 0,113.89028"
+           id="path3915-34-1-5" />
+      </g>
+      <g
+         id="g5475">
+        <rect
+           style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.48789454;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+           id="rect3077-1-8-2"
+           width="124.00904"
+           height="190.16202"
+           x="484.57968"
+           y="744.18237"
+           ry="0.63927996" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.3789345px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 508.92239,744.41229 0,189.34946"
+           id="path3915-38-6-8" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1770941px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 483.94382,766.00423 124.14637,0"
+           id="path3917-7-5-2" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 483.94363,850.5297 124.06578,0"
+           id="path3917-8-4-0-53" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 483.94363,829.3983 124.06578,0"
+           id="path3917-2-2-2-6" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 483.94363,808.26698 124.06578,0"
+           id="path3917-9-7-8-1" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 483.94363,787.13557 124.06578,0"
+           id="path3917-4-7-6-8" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.37808406px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 534.32325,744.41148 0,189.11597"
+           id="path3915-3-9-0-6" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.37861872px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 559.72408,744.41231 0,189.26271"
+           id="path3915-2-3-2-2" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.37962496px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 584.54982,744.4133 0,189.53907"
+           id="path3915-34-1-4-1" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 485.17377,871.66106 124.06577,0"
+           id="path3917-8-4-0-8-4" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 485.17375,892.79242 124.06579,0"
+           id="path3917-8-4-0-5-6" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 485.17375,913.92379 124.06578,0"
+           id="path3917-8-4-0-9-2" />
+      </g>
+      <flowRoot
+         transform="matrix(1.1386667,0,0,1.1386667,347.23559,280.9475)"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+         id="flowRoot4194-9"
+         xml:space="preserve"><flowRegion
+           id="flowRegion4196-1"><rect
+             y="585.16663"
+             x="130.81476"
+             height="34.345188"
+             width="88.893417"
+             id="rect4198-5" /></flowRegion><flowPara
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+           id="flowPara4200-0">CLUE</flowPara></flowRoot>      <flowRoot
+         transform="matrix(1.0708154,0,0,1.1386667,301.51365,437.77821)"
+         style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+         id="flowRoot2850-0-36"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2852-0-4"><rect
+             style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+             y="85.933609"
+             x="78.571426"
+             height="68.571426"
+             width="165"
+             id="rect2854-6-92" /></flowRegion><flowPara
+           id="flowPara4855-9">armes</flowPara></flowRoot>      <flowRoot
+         transform="matrix(1.0708154,0,0,1.1386667,300.16439,611.34635)"
+         style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+         id="flowRoot2850-0-3-3"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2852-0-8-4"><rect
+             style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+             y="85.933609"
+             x="78.571426"
+             height="68.571426"
+             width="165"
+             id="rect2854-6-9-4" /></flowRegion><flowPara
+           id="flowPara4857-0">pièces</flowPara></flowRoot>    </g>
+    <g
+       transform="translate(-293.57735,-0.22344755)"
+       id="g5490-6">
+      <rect
+         ry="1.3028356"
+         y="350.2894"
+         x="367.93967"
+         height="647.00269"
+         width="259.95132"
+         id="rect4008-0-7"
+         style="fill:#000000;fill-opacity:0.27777782;stroke:none" />
+      <path
+         sodipodi:nodetypes="cccccsc"
+         id="path2816-3-3"
+         d="m 377.54994,363.92877 0,623.3368 236.66069,0.84121 0,-593.89444 -86.20629,0 c 0,0 -1.61886,-30.64016 -31.71742,-30.28357 -102.96597,1.2199 -118.73698,0 -118.73698,0 z"
+         style="fill:none;stroke:#000000;stroke-width:1.15796888px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="ccsc"
+         id="path2818-9-8"
+         d="m 613.81361,565.62568 c -78.89332,-0.81334 -85.4,-0.81334 -85.4,-0.81334 0,0 0.49089,-27.70335 -25.21333,-27.65333 -118.64133,0.23089 -125.42177,-0.81332 -125.42177,-0.81332"
+         style="fill:none;stroke:#000000;stroke-width:1.13866663px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="ccsc"
+         id="path2818-1-1-4"
+         d="m 614.22607,738.37767 c -78.89333,-0.81333 -85.4,-0.81333 -85.4,-0.81333 0,0 0.49089,-27.70335 -25.21333,-27.65333 -118.64134,0.23089 -126.14221,-0.81333 -126.14221,-0.81333"
+         style="fill:none;stroke:#000000;stroke-width:1.13866663px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <flowRoot
+         transform="matrix(1.1386667,0,0,1.1386667,303.52696,281.52261)"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+         id="flowRoot2842-8-9"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2844-1-2"><rect
+             y="80.219322"
+             x="74.285713"
+             height="45"
+             width="119.28571"
+             id="rect2846-9-6" /></flowRegion><flowPara
+           id="flowPara2848-5-5">suspects</flowPara></flowRoot>      <flowRoot
+         transform="matrix(1.0708154,0,0,1.1386667,300.99136,267.10549)"
+         style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+         id="flowRoot2850-3-7"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2852-2-7"><rect
+             style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+             y="85.933609"
+             x="78.571426"
+             height="68.571426"
+             width="165"
+             id="rect2854-5-4" /></flowRegion><flowPara
+           style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+           id="flowPara2856-2-5">suspects</flowPara></flowRoot>      <flowRoot
+         transform="matrix(1.2408364,0,0,1.4062968,293.60945,254.28734)"
+         style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:150%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Arial;-inkscape-font-specification:Arial"
+         id="flowRoot2924-5-7"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2926-8-9"><rect
+             style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:150%;writing-mode:lr-tb;text-anchor:start;font-family:Arial;-inkscape-font-specification:Arial"
+             y="107.36218"
+             x="74.285713"
+             height="110.71429"
+             width="100.71429"
+             id="rect2928-6-8" /></flowRegion><flowPara
+           id="flowPara4843-7-3">Col. Moutarde</flowPara><flowPara
+           id="flowPara4845-7-0">Prof. Plum</flowPara><flowPara
+           id="flowPara4847-2-2">Mr Green</flowPara><flowPara
+           id="flowPara4849-2-2">Mme Peacock</flowPara><flowPara
+           id="flowPara4851-9-3">Miss Scarlett</flowPara><flowPara
+           id="flowPara4853-4-6">Mme White</flowPara></flowRoot>      <flowRoot
+         transform="matrix(1.2408364,0,0,1.4062968,295.60791,422.77103)"
+         style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:150%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Arial;-inkscape-font-specification:Arial"
+         id="flowRoot2924-4-1-7"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2926-5-9-1"><rect
+             style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:150%;writing-mode:lr-tb;text-anchor:start;font-family:Arial;-inkscape-font-specification:Arial"
+             y="107.36218"
+             x="74.285713"
+             height="110.71429"
+             width="100.71429"
+             id="rect2928-5-6-5" /></flowRegion><flowPara
+           id="flowPara4859-9-5">Couteau</flowPara><flowPara
+           id="flowPara4861-8-4">Chandelier</flowPara><flowPara
+           id="flowPara4863-2-0">Revolver</flowPara><flowPara
+           id="flowPara4865-5-2">Corde</flowPara><flowPara
+           id="flowPara4867-5-6">Tuyau de plomb</flowPara><flowPara
+           id="flowPara4869-4-0">Clé anglaise</flowPara></flowRoot>      <flowRoot
+         transform="matrix(1.2408364,0,0,1.4062968,297.964,594.7097)"
+         style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:150%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Arial;-inkscape-font-specification:Arial"
+         id="flowRoot2924-4-7-9-6"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2926-5-6-1-1"><rect
+             style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:150%;writing-mode:lr-tb;text-anchor:start;font-family:Arial;-inkscape-font-specification:Arial"
+             y="107.36218"
+             x="74.285713"
+             height="146.57205"
+             width="83.016548"
+             id="rect2928-5-1-2-1" /></flowRegion><flowPara
+           id="flowPara4873-5-1">Hall</flowPara><flowPara
+           id="flowPara4875-0-7">Salon</flowPara><flowPara
+           id="flowPara4877-8-3">Salle à manger</flowPara><flowPara
+           id="flowPara4879-3-0">Cuisine</flowPara><flowPara
+           id="flowPara4881-9-0">Salle de bal</flowPara><flowPara
+           id="flowPara4883-3-4">Serre</flowPara><flowPara
+           id="flowPara4885-9-8">Salle de billard</flowPara><flowPara
+           id="flowPara4887-6-3">Bibliothèque</flowPara><flowPara
+           id="flowPara4889-7-0">Bureau</flowPara></flowRoot>      <g
+         transform="matrix(1.1386667,0,0,1.1386667,303.52696,281.52261)"
+         id="g4010-9-1">
+        <rect
+           style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.08315599;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+           id="rect3077-9-2"
+           width="109.13078"
+           height="114.51638"
+           x="159.32729"
+           y="106.52361"
+           ry="0.3849771" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00220525px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 180.8173,106.60907 0,113.89028"
+           id="path3915-7-9" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03374767px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88062,125.79975 109.02784,0"
+           id="path3917-6-0" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,202.31881 108.95706,0"
+           id="path3917-8-9-3" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,183.18902 108.95706,0"
+           id="path3917-2-3-8" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,164.05923 108.95706,0"
+           id="path3917-9-5-8" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,144.92949 108.95706,0"
+           id="path3917-4-76-5" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00330603px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 203.12485,106.61017 0,114.14061"
+           id="path3915-3-6-7" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00220525px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 225.43237,106.60907 0,113.89028"
+           id="path3915-2-5-7" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00220525px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 247.23483,106.60907 0,113.89028"
+           id="path3915-34-8-0" />
+      </g>
+      <g
+         id="g4010-1-2-8"
+         transform="matrix(1.1386667,0,0,1.1386667,303.52696,452.23907)">
+        <rect
+           style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.08315599;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+           id="rect3077-1-5-9"
+           width="109.13078"
+           height="114.51638"
+           x="159.32729"
+           y="106.52361"
+           ry="0.3849771" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00220525px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 180.8173,106.60907 0,113.89028"
+           id="path3915-38-4-3" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03374767px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88062,125.79975 109.02784,0"
+           id="path3917-7-4-0" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,202.31881 108.95706,0"
+           id="path3917-8-4-1-7" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,183.18902 108.95706,0"
+           id="path3917-2-2-6-4" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,164.05923 108.95706,0"
+           id="path3917-9-7-1-7" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,144.92949 108.95706,0"
+           id="path3917-4-7-63-8" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00330603px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 203.12485,106.61017 0,114.14061"
+           id="path3915-3-9-3-3" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00220525px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 225.43237,106.60907 0,113.89028"
+           id="path3915-2-3-5-7" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00220525px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 247.23483,106.60907 0,113.89028"
+           id="path3915-34-1-5-1" />
+      </g>
+      <g
+         id="g5475-0">
+        <rect
+           style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.48789454;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+           id="rect3077-1-8-2-0"
+           width="124.00904"
+           height="190.16202"
+           x="484.57968"
+           y="744.18237"
+           ry="0.63927996" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.3789345px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 508.92239,744.41229 0,189.34946"
+           id="path3915-38-6-8-8" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1770941px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 483.94382,766.00423 124.14637,0"
+           id="path3917-7-5-2-3" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 483.94363,850.5297 124.06578,0"
+           id="path3917-8-4-0-53-4" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 483.94363,829.3983 124.06578,0"
+           id="path3917-2-2-2-6-5" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 483.94363,808.26698 124.06578,0"
+           id="path3917-9-7-8-1-0" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 483.94363,787.13557 124.06578,0"
+           id="path3917-4-7-6-8-1" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.37808406px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 534.32325,744.41148 0,189.11597"
+           id="path3915-3-9-0-6-4" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.37861872px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 559.72408,744.41231 0,189.26271"
+           id="path3915-2-3-2-2-5" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.37962496px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 584.54982,744.4133 0,189.53907"
+           id="path3915-34-1-4-1-6" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 485.17377,871.66106 124.06577,0"
+           id="path3917-8-4-0-8-4-2" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 485.17375,892.79242 124.06579,0"
+           id="path3917-8-4-0-5-6-0" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 485.17375,913.92379 124.06578,0"
+           id="path3917-8-4-0-9-2-3" />
+      </g>
+      <flowRoot
+         transform="matrix(1.1386667,0,0,1.1386667,347.23559,280.9475)"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+         id="flowRoot4194-9-5"
+         xml:space="preserve"><flowRegion
+           id="flowRegion4196-1-6"><rect
+             y="585.16663"
+             x="130.81476"
+             height="34.345188"
+             width="88.893417"
+             id="rect4198-5-6" /></flowRegion><flowPara
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+           id="flowPara4200-0-6">CLUE</flowPara></flowRoot>      <flowRoot
+         transform="matrix(1.0708154,0,0,1.1386667,301.51365,437.77821)"
+         style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+         id="flowRoot2850-0-36-7"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2852-0-4-6"><rect
+             style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+             y="85.933609"
+             x="78.571426"
+             height="68.571426"
+             width="165"
+             id="rect2854-6-92-7" /></flowRegion><flowPara
+           id="flowPara4855-9-7">armes</flowPara></flowRoot>      <flowRoot
+         transform="matrix(1.0708154,0,0,1.1386667,300.16439,611.34635)"
+         style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+         id="flowRoot2850-0-3-3-1"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2852-0-8-4-9"><rect
+             style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+             y="85.933609"
+             x="78.571426"
+             height="68.571426"
+             width="165"
+             id="rect2854-6-9-4-1" /></flowRegion><flowPara
+           id="flowPara4857-0-6">pièces</flowPara></flowRoot>    </g>
+    <g
+       transform="translate(286.37042,-0.22344755)"
+       id="g5490-7">
+      <rect
+         ry="1.3028356"
+         y="350.2894"
+         x="367.93967"
+         height="647.00269"
+         width="259.95132"
+         id="rect4008-0-2"
+         style="fill:#000000;fill-opacity:0.27777782;stroke:none" />
+      <path
+         sodipodi:nodetypes="cccccsc"
+         id="path2816-3-7"
+         d="m 377.54994,363.92877 0,623.3368 236.66069,0.84121 0,-593.89444 -86.20629,0 c 0,0 -1.61886,-30.64016 -31.71742,-30.28357 -102.96597,1.2199 -118.73698,0 -118.73698,0 z"
+         style="fill:none;stroke:#000000;stroke-width:1.15796888px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="ccsc"
+         id="path2818-9-6"
+         d="m 613.81361,565.62568 c -78.89332,-0.81334 -85.4,-0.81334 -85.4,-0.81334 0,0 0.49089,-27.70335 -25.21333,-27.65333 -118.64133,0.23089 -125.42177,-0.81332 -125.42177,-0.81332"
+         style="fill:none;stroke:#000000;stroke-width:1.13866663px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="ccsc"
+         id="path2818-1-1-5"
+         d="m 614.22607,738.37767 c -78.89333,-0.81333 -85.4,-0.81333 -85.4,-0.81333 0,0 0.49089,-27.70335 -25.21333,-27.65333 -118.64134,0.23089 -126.14221,-0.81333 -126.14221,-0.81333"
+         style="fill:none;stroke:#000000;stroke-width:1.13866663px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <flowRoot
+         transform="matrix(1.1386667,0,0,1.1386667,303.52696,281.52261)"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+         id="flowRoot2842-8-1"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2844-1-3"><rect
+             y="80.219322"
+             x="74.285713"
+             height="45"
+             width="119.28571"
+             id="rect2846-9-9" /></flowRegion><flowPara
+           id="flowPara2848-5-9">suspects</flowPara></flowRoot>      <flowRoot
+         transform="matrix(1.0708154,0,0,1.1386667,300.99136,267.10549)"
+         style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+         id="flowRoot2850-3-5"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2852-2-9"><rect
+             style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+             y="85.933609"
+             x="78.571426"
+             height="68.571426"
+             width="165"
+             id="rect2854-5-2" /></flowRegion><flowPara
+           style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+           id="flowPara2856-2-6">suspects</flowPara></flowRoot>      <flowRoot
+         transform="matrix(1.2408364,0,0,1.4062968,293.60945,254.28734)"
+         style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:150%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Arial;-inkscape-font-specification:Arial"
+         id="flowRoot2924-5-5"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2926-8-3"><rect
+             style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:150%;writing-mode:lr-tb;text-anchor:start;font-family:Arial;-inkscape-font-specification:Arial"
+             y="107.36218"
+             x="74.285713"
+             height="110.71429"
+             width="100.71429"
+             id="rect2928-6-2" /></flowRegion><flowPara
+           id="flowPara4843-7-4">Col. Moutarde</flowPara><flowPara
+           id="flowPara4845-7-4">Prof. Plum</flowPara><flowPara
+           id="flowPara4847-2-4">Mr Green</flowPara><flowPara
+           id="flowPara4849-2-27">Mme Peacock</flowPara><flowPara
+           id="flowPara4851-9-9">Miss Scarlett</flowPara><flowPara
+           id="flowPara4853-4-2">Mme White</flowPara></flowRoot>      <flowRoot
+         transform="matrix(1.2408364,0,0,1.4062968,295.60791,422.77103)"
+         style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:150%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Arial;-inkscape-font-specification:Arial"
+         id="flowRoot2924-4-1-3"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2926-5-9-7"><rect
+             style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:150%;writing-mode:lr-tb;text-anchor:start;font-family:Arial;-inkscape-font-specification:Arial"
+             y="107.36218"
+             x="74.285713"
+             height="110.71429"
+             width="100.71429"
+             id="rect2928-5-6-3" /></flowRegion><flowPara
+           id="flowPara4859-9-1">Couteau</flowPara><flowPara
+           id="flowPara4861-8-5">Chandelier</flowPara><flowPara
+           id="flowPara4863-2-7">Revolver</flowPara><flowPara
+           id="flowPara4865-5-8">Corde</flowPara><flowPara
+           id="flowPara4867-5-5">Tuyau de plomb</flowPara><flowPara
+           id="flowPara4869-4-8">Clé anglaise</flowPara></flowRoot>      <flowRoot
+         transform="matrix(1.2408364,0,0,1.4062968,297.964,594.7097)"
+         style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:150%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Arial;-inkscape-font-specification:Arial"
+         id="flowRoot2924-4-7-9-3"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2926-5-6-1-2"><rect
+             style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:150%;writing-mode:lr-tb;text-anchor:start;font-family:Arial;-inkscape-font-specification:Arial"
+             y="107.36218"
+             x="74.285713"
+             height="146.57205"
+             width="83.016548"
+             id="rect2928-5-1-2-4" /></flowRegion><flowPara
+           id="flowPara4873-5-11">Hall</flowPara><flowPara
+           id="flowPara4875-0-5">Salon</flowPara><flowPara
+           id="flowPara4877-8-9">Salle à manger</flowPara><flowPara
+           id="flowPara4879-3-5">Cuisine</flowPara><flowPara
+           id="flowPara4881-9-1">Salle de bal</flowPara><flowPara
+           id="flowPara4883-3-0">Serre</flowPara><flowPara
+           id="flowPara4885-9-6">Salle de billard</flowPara><flowPara
+           id="flowPara4887-6-4">Bibliothèque</flowPara><flowPara
+           id="flowPara4889-7-5">Bureau</flowPara></flowRoot>      <g
+         transform="matrix(1.1386667,0,0,1.1386667,303.52696,281.52261)"
+         id="g4010-9-3">
+        <rect
+           style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.08315599;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+           id="rect3077-9-0"
+           width="109.13078"
+           height="114.51638"
+           x="159.32729"
+           y="106.52361"
+           ry="0.3849771" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00220525px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 180.8173,106.60907 0,113.89028"
+           id="path3915-7-8" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03374767px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88062,125.79975 109.02784,0"
+           id="path3917-6-9" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,202.31881 108.95706,0"
+           id="path3917-8-9-1" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,183.18902 108.95706,0"
+           id="path3917-2-3-3" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,164.05923 108.95706,0"
+           id="path3917-9-5-4" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,144.92949 108.95706,0"
+           id="path3917-4-76-7" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00330603px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 203.12485,106.61017 0,114.14061"
+           id="path3915-3-6-4" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00220525px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 225.43237,106.60907 0,113.89028"
+           id="path3915-2-5-6" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00220525px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 247.23483,106.60907 0,113.89028"
+           id="path3915-34-8-3" />
+      </g>
+      <g
+         id="g4010-1-2-6"
+         transform="matrix(1.1386667,0,0,1.1386667,303.52696,452.23907)">
+        <rect
+           style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.08315599;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+           id="rect3077-1-5-5"
+           width="109.13078"
+           height="114.51638"
+           x="159.32729"
+           y="106.52361"
+           ry="0.3849771" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00220525px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 180.8173,106.60907 0,113.89028"
+           id="path3915-38-4-2" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03374767px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88062,125.79975 109.02784,0"
+           id="path3917-7-4-8" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,202.31881 108.95706,0"
+           id="path3917-8-4-1-1" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,183.18902 108.95706,0"
+           id="path3917-2-2-6-0" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,164.05923 108.95706,0"
+           id="path3917-9-7-1-3" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.03341198px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 158.88045,144.92949 108.95706,0"
+           id="path3917-4-7-63-1" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00330603px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 203.12485,106.61017 0,114.14061"
+           id="path3915-3-9-3-5" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00220525px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 225.43237,106.60907 0,113.89028"
+           id="path3915-2-3-5-5" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.00220525px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 247.23483,106.60907 0,113.89028"
+           id="path3915-34-1-5-2" />
+      </g>
+      <g
+         id="g5475-2">
+        <rect
+           style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.48789454;stroke-linecap:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+           id="rect3077-1-8-2-1"
+           width="124.00904"
+           height="190.16202"
+           x="484.57968"
+           y="744.18237"
+           ry="0.63927996" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.3789345px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 508.92239,744.41229 0,189.34946"
+           id="path3915-38-6-8-7" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1770941px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 483.94382,766.00423 124.14637,0"
+           id="path3917-7-5-2-4" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 483.94363,850.5297 124.06578,0"
+           id="path3917-8-4-0-53-8" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 483.94363,829.3983 124.06578,0"
+           id="path3917-2-2-2-6-2" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 483.94363,808.26698 124.06578,0"
+           id="path3917-9-7-8-1-3" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 483.94363,787.13557 124.06578,0"
+           id="path3917-4-7-6-8-6" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.37808406px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 534.32325,744.41148 0,189.11597"
+           id="path3915-3-9-0-6-3" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.37861872px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 559.72408,744.41231 0,189.26271"
+           id="path3915-2-3-2-2-0" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.37962496px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 584.54982,744.4133 0,189.53907"
+           id="path3915-34-1-4-1-3" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 485.17377,871.66106 124.06577,0"
+           id="path3917-8-4-0-8-4-5" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 485.17375,892.79242 124.06579,0"
+           id="path3917-8-4-0-5-6-2" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.1767118px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 485.17375,913.92379 124.06578,0"
+           id="path3917-8-4-0-9-2-8" />
+      </g>
+      <flowRoot
+         transform="matrix(1.1386667,0,0,1.1386667,347.23559,280.9475)"
+         style="font-size:40px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;font-family:Bitstream Vera Sans"
+         id="flowRoot4194-9-0"
+         xml:space="preserve"><flowRegion
+           id="flowRegion4196-1-7"><rect
+             y="585.16663"
+             x="130.81476"
+             height="34.345188"
+             width="88.893417"
+             id="rect4198-5-2" /></flowRegion><flowPara
+           style="font-size:28px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+           id="flowPara4200-0-2">CLUE</flowPara></flowRoot>      <flowRoot
+         transform="matrix(1.0708154,0,0,1.1386667,301.51365,437.77821)"
+         style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+         id="flowRoot2850-0-36-5"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2852-0-4-9"><rect
+             style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+             y="85.933609"
+             x="78.571426"
+             height="68.571426"
+             width="165"
+             id="rect2854-6-92-1" /></flowRegion><flowPara
+           id="flowPara4855-9-0">armes</flowPara></flowRoot>      <flowRoot
+         transform="matrix(1.0708154,0,0,1.1386667,300.16439,611.34635)"
+         style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+         id="flowRoot2850-0-3-3-8"
+         xml:space="preserve"><flowRegion
+           id="flowRegion2852-0-8-4-5"><rect
+             style="font-size:20.81073761px;font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;font-family:Arial Black;-inkscape-font-specification:Arial Black Heavy"
+             y="85.933609"
+             x="78.571426"
+             height="68.571426"
+             width="165"
+             id="rect2854-6-9-4-0" /></flowRegion><flowPara
+           id="flowPara4857-0-7">pièces</flowPara></flowRoot>    </g>
+  </g>
+</svg>

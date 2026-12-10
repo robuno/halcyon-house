@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1b1622">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>Halcyon House</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="conn" class="conn hidden" data-i18n="Reconnecting…">Reconnecting…</div>
+
+  <!-- HOME -->
+  <section id="home" class="screen">
+    <div class="home-inner">
+      <div class="home-top"><button class="btn small ghost js-settings">⚙️ Settings</button><button class="btn small ghost js-lang">Türkçe</button></div>
+      <div class="crest">🗝️</div>
+      <h1>Halcyon House</h1>
+      <p class="tag" data-i18n="A murder at midnight. Six guests. One truth.">A murder at midnight. Six guests. One truth.</p>
+      <label class="field"><span data-i18n="Your name">Your name</span>
+        <input id="name" maxlength="16" autocomplete="nickname" placeholder="e.g. Alex" data-i18n-ph="e.g. Alex">
+      </label>
+      <button id="btnCreate" class="btn primary big" data-i18n="Create a room">Create a room</button>
+      <div class="or" data-i18n="or join with a code">or join with a code</div>
+      <div class="join-row">
+        <input id="joinCode" maxlength="5" placeholder="CODE" data-i18n-ph="CODE" autocapitalize="characters" autocomplete="off">
+        <button id="btnJoin" class="btn big" data-i18n="Join">Join</button>
+      </div>
+      <button id="btnRules" class="btn link" data-i18n="How to play">How to play</button>
+    </div>
+  </section>
+
+  <!-- LOBBY -->
+  <section id="lobby" class="screen hidden">
+    <header class="bar">
+      <button id="btnLeave" class="btn small ghost" data-i18n="Leave">Leave</button>
+      <div class="bar-title" data-i18n="Lobby">Lobby</div>
+      <div class="bar-right"><button class="btn small ghost js-lang">Türkçe</button><button class="btn small ghost js-rules" data-i18n="Rules">Rules</button></div>
+    </header>
+    <div class="scroll pad">
+      <div class="invite card-box">
+        <div class="muted" data-i18n="Invite code">Invite code</div>
+        <div id="lobbyCode" class="code"></div>
+        <button id="btnShare" class="btn" data-i18n="Share invite link">Share invite link</button>
+      </div>
+      <h3><span data-i18n="Players">Players</span> <span id="playerCount" class="muted"></span></h3>
+      <ul id="lobbyPlayers" class="plist"></ul>
+      <h3 data-i18n="Choose your suspect">Choose your suspect</h3>
+      <div id="suspectPick" class="suspect-grid"></div>
+      <h3 data-i18n="Game settings">Game settings</h3>
+      <div id="settingsBox" class="settings"></div>
+      <div class="lobby-foot">
+        <button id="btnStart" class="btn primary big" data-i18n="Start game">Start game</button>
+        <div id="lobbyWait" class="muted center"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GAME -->
+  <section id="game" class="screen hidden">
+    <header class="bar">
+      <div id="turnInfo" class="turn-info"></div>
+      <div id="timer" class="timer hidden"></div>
+      <div class="code-chip" id="gameCode"></div>
+    </header>
+    <div id="suggestBanner" class="banner hidden"></div>
+    <main class="tabs-body">
+      <div id="tab-board" class="tab active">
+        <div id="boardWrap" class="board-wrap"><div id="board"></div></div>
+        <div class="board-tools">
+          <button id="btnZoom" class="btn small ghost">🔍 Zoom</button>
+          <div id="legend" class="legend"></div>
+        </div>
+      </div>
+      <div id="tab-notes" class="tab scroll pad"></div>
+      <div id="tab-cards" class="tab scroll pad"></div>
+      <div id="tab-log" class="tab">
+        <div id="logList" class="log scroll"></div>
+        <form id="chatForm" class="chat"><input id="chatInput" maxlength="200" placeholder="Say something…" data-i18n-ph="Say something…"><button class="btn small" data-i18n="Send">Send</button></form>
+      </div>
+    </main>
+    <div id="actions" class="actions"></div>
+    <nav class="tabbar">
+      <button data-tab="board" class="active">🗺️<span data-label="Board">Board</span></button>
+      <button data-tab="notes">📓<span data-label="Notes">Notes</span></button>
+      <button data-tab="cards">🃏<span data-label="Cards">Cards</span></button>
+      <button data-tab="log">📜<span data-label="Log">Log</span><i id="logDot" class="dot hidden"></i></button>
+    </nav>
+  </section>
+
+  <!-- MODAL -->
+  <div id="modal" class="modal hidden"><div class="sheet" id="sheet"></div></div>
+  <div id="toast" class="toast hidden"></div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
