@@ -39,10 +39,19 @@ npm run tunnel
 This prints a public `https://….trycloudflare.com` link. Share it, and anyone on any network can play.
 The link only works while your laptop and both terminals are running.
 
-**Permanent option:** deploy the folder to any Node host, such as Render, Railway or Fly.io.
-- Build command: `npm install`
-- Start command: `npm start`
-- The server reads the `PORT` environment variable. WebSockets are served at `/ws` on the same host.
+**Permanent option: Netlify (free).** See [Deploy to Netlify](#deploy-to-netlify) below.
+
+## Deploy to Netlify
+The game runs fully on Netlify: the page is a static site, game actions go to a Netlify Function (`/api/action`), and rooms are saved in Netlify Blobs. Phones check for updates about once a second.
+
+1. Push this folder to a GitHub (or GitLab/Bitbucket) repository.
+2. On [app.netlify.com](https://app.netlify.com): **Add new site → Import an existing project**, then pick the repo.
+3. Leave the settings as they are. `netlify.toml` already sets build command `npm run build`, publish directory `dist`, and the function.
+4. Click **Deploy**. Share `https://<your-site>.netlify.app`. Invite links look like `https://<your-site>.netlify.app/ABCDE`.
+
+Without Git, you can use the CLI instead: `npm i -g netlify-cli`, then `netlify login`, then `netlify deploy --prod` from this folder.
+
+Every poll is one function call, so a long game with 6 phones makes tens of thousands of calls. That fits Netlify's free tier for casual play, but check your usage page if you play a lot.
 
 ## Features
 - Invite-code rooms for 2–6 players, with share links (`https://host/ABCDE`)
@@ -68,9 +77,12 @@ npm test
 ```
 shared/board.js   board, cards, movement (used by server and browser)
 server/game.js    authoritative rules engine
-server/index.js   HTTP static server + WebSocket rooms
+server/api.js     request handler (load room → apply action → save), shared by both hosts
+server/index.js   local server: static files + /api/action with in-memory rooms
+netlify/          Netlify Function wrapping server/api.js with Netlify Blobs storage
+scripts/build.mjs copies public/ + shared/ into dist/ for Netlify
 public/           mobile web client (no build step)
 test/             engine tests
 ```
 
-Note: rooms live in server memory. Restarting the server ends any games in progress.
+Note: with `npm start`, rooms live in memory, so restarting ends games in progress. On Netlify, rooms are stored in Netlify Blobs.

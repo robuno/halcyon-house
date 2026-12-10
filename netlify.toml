@@ -1,0 +1,13 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[functions]
+  node_bundler = "esbuild"
+
+# Invite links like https://your-site.netlify.app/ABCDE open the app.
+# (Rewrites never shadow real files, so /app.js etc. are served normally.)
+[[redirects]]
+  from = "/:code"
+  to = "/index.html"
+  status = 200

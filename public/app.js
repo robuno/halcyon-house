@@ -15,12 +15,9 @@ const savePrefs = () => localStorage.setItem('hh-prefs', JSON.stringify(prefs));
 const vib = (pattern) => { if (prefs.vibrate) navigator.vibrate?.(pattern); };
 
 // ---------------- state ----------------
-let ws = null;
 let state = null;
 let clockOffset = 0;
 let session = JSON.parse(localStorage.getItem('hh-session') || 'null');
-let pendingAction = null;
-let retry = 0;
 let selectedCell = null;
 let modalKind = null;
 let lastLogLen = 0;
@@ -54,32 +51,63 @@ const isLight = (hex) => {
 };
 const tokDot = (sid, size) => sid ? `<span class="tok" style="background:${SUSPECT_BY_ID[sid].color}${size ? `;width:${size}px;height:${size}px` : ''}"></span>` : '';
 
-// ---------------- connection ----------------
-function wsUrl() { return `${location.protocol === 'https:' ? 'wss' : 'ws'}://${location.host}/ws`; }
+// ---------------- connection (HTTP actions + polling) ----------------
+// Works on serverless hosts (Netlify): every action is a POST to /api/action and
+// each device polls for updates. Requests run one at a time so responses never
+// arrive out of order.
+const POLL_MS = 1200;
+let since = 0;       // last private-message seq we've handled
+let ver = null;      // server state version we last received
+let failures = 0;
+let pollTimer = null;
+let queue = Promise.resolve();
+let busy = 0;
 
-function connect() {
-  if (ws && (ws.readyState === 0 || ws.readyState === 1)) return;
-  ws = new WebSocket(wsUrl());
-  ws.onopen = () => {
-    retry = 0;
-    $('conn').classList.add('hidden');
-    if (session) raw({ type: 'resume', code: session.code, token: session.token });
-    if (pendingAction) { raw(pendingAction); pendingAction = null; }
+function request(msg) {
+  busy++;
+  const run = async () => {
+    const body = { ...msg, since, v: ver };
+    if (session && msg.type !== 'create' && msg.type !== 'join') { body.code = session.code; body.token = session.token; }
+    try {
+      const res = await fetch('/api/action', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
+      });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const data = await res.json();
+      failures = 0;
+      $('conn').classList.add('hidden');
+      if (data.v != null) ver = data.v;
+      for (const m of data.msgs || []) {
+        if (m.seq != null) { if (m.seq <= since) continue; since = m.seq; }
+        onMessage(m);
+      }
+      if (data.seq != null) since = Math.max(since, data.seq);
+    } catch (e) {
+      failures++;
+      if (session) $('conn').classList.remove('hidden');
+      if (msg.type !== 'sync') { if (diceAnim && !diceAnim.key) finishDice(); toast(t('Reconnecting…')); }
+    } finally { busy--; }
   };
-  ws.onmessage = (e) => onMessage(JSON.parse(e.data));
-  ws.onclose = () => {
-    if (session) $('conn').classList.remove('hidden');
-    const delay = Math.min(1000 * 2 ** retry++, 8000);
-    setTimeout(connect, delay);
-  };
+  queue = queue.then(run);
+  return queue;
 }
-function raw(msg) { if (ws?.readyState === 1) ws.send(JSON.stringify(msg)); }
-function send(type, data = {}) {
-  const msg = { type, ...data };
-  if (ws?.readyState === 1) raw(msg); else { pendingAction = msg; connect(); }
+
+function send(type, data = {}) { return request({ type, ...data }); }
+
+function schedulePoll(delay = POLL_MS) {
+  clearTimeout(pollTimer);
+  pollTimer = setTimeout(poll, delay);
 }
-document.addEventListener('visibilitychange', () => { if (!document.hidden) connect(); });
-setInterval(() => raw({ type: 'ping' }), 20000);
+async function poll() {
+  if (!session || document.hidden) return;
+  if (!busy) await request({ type: 'sync' });
+  schedulePoll(failures ? Math.min(1000 * 2 ** failures, 8000) : POLL_MS);
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden && session) schedulePoll(0); });
+
+function startSession() {
+  if (session) { ver = null; send('resume').then(() => schedulePoll()); }
+}
 
 function saveSession(s) {
   session = s;
@@ -87,6 +115,8 @@ function saveSession(s) {
 }
 
 function goHome(msg) {
+  clearTimeout(pollTimer);
+  ver = null; since = 0;
   saveSession(null);
   state = null;
   overShown = false;
@@ -101,6 +131,7 @@ function onMessage(m) {
     case 'joined':
       saveSession({ code: m.code, token: m.token, playerId: m.playerId });
       history.replaceState(null, '', '/' + m.code);
+      schedulePoll();
       break;
     case 'state':
       clockOffset = m.state.now - Date.now();
@@ -989,5 +1020,5 @@ function applyStatic() {
 
 // ---------------- boot ----------------
 applyStatic();
-connect();
+startSession();
 if (!session) show('home');
